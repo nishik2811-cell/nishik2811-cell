@@ -37,7 +37,14 @@ night owl &nbsp;·&nbsp; chronic coffee drinker &nbsp;·&nbsp; likes to talk to 
 
 <sub>learning → C++ / Java / DSA &nbsp;&nbsp;·&nbsp;&nbsp; building → little things &nbsp;&nbsp;·&nbsp;&nbsp; exploring → machine learning &nbsp;&nbsp;·&nbsp;&nbsp; status → probably debugging</sub>
 
-`C` `C++` `Java` `Python` `HTML` `CSS` `JavaScript` `SQL` `NumPy` `Pandas` `Matplotlib` `MATLAB` `Git` `GitHub` `VS Code` `Canva` `Framer` `Vercel`
+<sub>languages</sub><br/>
+`C` `C++` `Java` `Python` `JavaScript` `SQL` `HTML` `CSS` `MATLAB`
+
+<sub>data & ml</sub><br/>
+`NumPy` `Pandas` `Matplotlib` `scikit-learn` `Jupyter` `Google Colab`
+
+<sub>tools & design</sub><br/>
+`Git` `GitHub` `VS Code` `Figma` `Canva` `Framer` `Vercel`
 
 ---
 
